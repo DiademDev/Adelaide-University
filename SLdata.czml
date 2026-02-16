@@ -1,0 +1,134 @@
+[  {    
+    "id": "document",    
+    "name": "Sign Location Plan",    
+    "version": "1.0"  },  
+    
+    {    
+    "id": "Label-01",    
+    "name": "Wall Mounted Identification Sign",    
+    "description": "<img src='img/IDw1_01.jpg' alt='Main entry photo' width= '600' height='450'><strong>Location 10</strong><br>High level panoramic format - 17,785(w) x 1,800(h)mm<br>Wall Mounted<br>Single-sided<br>Illuminated<br><br><strong>LOGO</strong><br>Fabricated aluminium, returns painted white<br>Flexface sign faces with blue day/night vinyl<br>Aluminium trim angles to secure sign face<br><br><strong>LETTERS</strong><br>Fabricated aluminium, returns painted white<br>Corian sign faces with blue day/night vinyl<br>All internal sign faces painted white<br>Logo and letters fixed directly to building facade,<br>internally illuminated through faces,<br>sign to illuminate white at night.<br><br><a href='ID_03.html' target='_blank'>3D model example</a>",    
+    "billboard": {      
+        "image": "img/ID1w-01.png", 
+        "scale": 0.5,
+        "clampToGround": true },    
+    "position": {
+      "cartographicDegrees": [138.602487403, -34.9192861045,  93] 
+    }
+  },
+
+    {    
+    "id": "Label-02",    
+    "name": "Wall Mounted Identification Sign",    
+    "description": "<img src='img/IDw2_02.jpg' alt='Main entry photo' width= '600' height='450'><strong>Location 6</strong><br>High level sign - Stacked format - 8,170(w) x 8,185(h)mm<br>Wall Mounted<br>Single-sided<br>Illuminated<br><br><strong>LOGO</strong><br>Fabricated aluminium, returns painted white<br>Flexface sign faces with blue day/night vinyl<br>Aluminium trim angles to secure sign face<br><br><strong>LETTERS</strong><br>Fabricated aluminium, returns painted white<br>Corian sign faces with blue day/night vinyl<br>All internal sign faces painted white<br>Logo and letters fixed directly to building facade,<br>internally illuminated through faces,<br>sign to illuminate white at night.<br><br><a href='ID_02.html' target='_blank'>3D model example</a>",   
+    "billboard": {      
+        "image": "img/ID1w-02.png",      
+        "scale": 0.5,
+        "clampToGround": true },  
+    "position": {
+        "cartographicDegrees": [138.6023503494, -34.9191591688, 93]  
+    }
+  },
+
+    {    
+    "id": "Label-03",    
+    "name": "Wall Mounted Identification Sign",    
+    "description": "<img src='img/IDw1_03.jpg' alt='Main entry photo' width= '600' height='450'><strong>Location 11</strong><br>High level panoramic format - 19,850(w) x 2,000(h)mm<br>Wall Mounted<br>Illuminated<br>Single-sided<br><br><strong>LOGO</strong><br>Fabricated aluminium, returns painted white<br>Flexface sign faces with blue day/night vinyl<br>Aluminium trim angles to secure sign face<br><br><strong>LETTERS</strong><br>Fabricated aluminium, returns painted white<br>Corian sign faces with blue day/night vinyl<br>All internal sign faces painted white<br>Logo and letters fixed directly to building facade,<br>internally illuminated through faces,<br>sign to illuminate white at night.<br><br><a href='ID_03.html' target='_blank'>3D model example</a>",      
+    "billboard": {      
+         "image": "img/ID1w-01.png",      
+        "scale": 0.5,
+        "clampToGround": true },  
+    "position": {
+         "cartographicDegrees": [138.6058108343, -34.9216673796,  93] 
+    }
+  },
+
+    {    
+    "id": "Label-04",    
+    "name": "Wall Mounted Identification Sign",    
+    "description": "<img src='img/IDw1_04.jpg' alt='Main entry photo' width= '600' height='450'><strong>Location 9</strong><br>High level panoramic format - 19,850(w) x 2,000(h)mm<br>Wall Mounted<br>Illuminated<br>Single-sided<br><br><strong>LOGO</strong><br>Fabricated aluminium, returns painted white<br>Flexface sign faces with blue day/night vinyl<br>Aluminium trim angles to secure sign face<br><br><strong>LETTERS</strong><br>Fabricated aluminium, returns painted white<br>Corian sign faces with blue day/night vinyl<br>All internal sign faces painted white<br>Logo and letters fixed directly to building facade,<br>internally illuminated through faces,<br>sign to illuminate white at night.<br><br><a href='ID_03.html' target='_blank'>3D model example</a>",     
+    "billboard": {      
+        "image": "img/ID1w-02.png",      
+        "scale": 0.5,
+        "clampToGround": true },    
+    "position": {
+      "cartographicDegrees": [138.6058716126, -34.9219035311, 93] 
+    }
+  },
+
+    {    
+    "id": "Label-05",    
+    "name": "Wall Mounted Identification Sign",    
+    "description": "<img src='img/IDw2_05.jpg' alt='Main entry photo' width= '600' height='450'><strong>Location 3</strong><br>High level sign - Stacked format - 3,500(w) x 3,500(h)mm<br>Wall Mounted<br>Illuminated<br>Single-sided<br><br><strong>LOGO</strong><br>Fabricated aluminium, returns painted white<br>Flexface sign faces with blue day/night vinyl<br>Aluminium trim angles to secure sign face<br><br><strong>LETTERS</strong><br>Fabricated aluminium, returns painted white<br>Corian sign faces with blue day/night vinyl<br>All internal sign faces painted white<br>Logo and letters fixed directly to building facade,<br>internally illuminated through faces,<br>sign to illuminate white at night.<br><br><a href='ID_02.html' target='_blank'>3D model example</a>",    
+    "billboard": {      
+        "image": "img/ID1w-01.png",      
+        "scale": 0.5,
+        "clampToGround": true },     
+    "position": {
+      "cartographicDegrees": [138.5909711295, -34.9216321238, 98]
+    }
+  },
+
+    {    
+    "id": "Label-06",    
+    "name": "Wall Mounted Identification Sign",    
+    "description": "<img src='img/IDw2_06.jpg' alt='Main entry photo' width= '600' height='450'><strong>Location 4</strong><br>High level sign - Stacked format</strong> - 6,000(w) x 6,000(h)mm<br>Wall Mounted<br>Illuminated<br>Single-sided<br><br><strong>LOGO</strong><br>Fabricated aluminium, returns painted white<br>Flexface sign faces with blue day/night vinyl<br>Aluminium trim angles to secure sign face<br><br><strong>LETTERS</strong><br>Fabricated aluminium, returns painted white<br>Corian sign faces with blue day/night vinyl<br>All internal sign faces painted white<br>Logo and letters fixed directly to building facade,<br>internally illuminated through faces,<br>sign to illuminate white at night.<br><br><a href='ID_02.html' target='_blank'>3D model example</a>",     
+    "billboard": {      
+        "image": "img/ID1w-02.png",      
+        "scale": 0.5,
+        "clampToGround": true },   
+    "position": {
+      "cartographicDegrees": [138.5910529762, -34.9214558387, 98]
+    }
+  },
+
+    {    
+    "id": "Label-07",    
+    "name": "Wall Mounted Identification Sign",    
+    "description": "<img src='img/IDw3_07.jpg' alt='Main entry photo' width= '600' height='450'><strong>Location 2</strong><br>High level inline format</strong> - 14,240(w) x 3,000(h)mm<br>Wall Mounted<br>Illuminated<br>Single-sided<br><br><strong>LOGO</strong><br>Fabricated aluminium, returns painted white<br>Flexface sign faces with blue day/night vinyl<br>Aluminium trim angles to secure sign face<br><br><strong>LETTERS</strong><br>Fabricated aluminium, returns painted white<br>Corian sign faces with blue day/night vinyl<br>All internal sign faces painted white<br>Logo and letters fixed directly to building facade,<br>internally illuminated through faces,<br>sign to illuminate white at night.<br><br><a href='ID_01.html' target='_blank'>3D model example</a>",     
+    "billboard": {      
+        "image": "img/ID1w-01.png",      
+        "scale": 0.5,
+        "clampToGround": true },    
+    "position": {
+      "cartographicDegrees": [138.5930653634, -34.9216907066, 96]
+    }
+  },
+    {    
+    "id": "Label-08",    
+    "name": "Wall Mounted Identification Sign",    
+    "description": "<img src='img/IDw3_08.jpg' alt='Main entry photo' width= '600' height='450'><strong>Location 1</strong><br>High level inline format</strong> - 14,240(w) x 3,000(h)mm<br>Wall mounted<br>Illuminated<br>Single-sided<br><br><strong>LOGO</strong><br>Fabricated aluminium, returns painted white<br>Flexface sign faces with blue day/night vinyl<br>Aluminium trim angles to secure sign face<br><br><strong>LETTERS</strong><br>Fabricated aluminium, returns painted white<br>Corian sign faces with blue day/night vinyl<br>All internal sign faces painted white<br>Logo and letters fixed directly to building facade,<br>internally illuminated through faces,<br>sign to illuminate white at night.<br><br><a href='ID_01.html' target='_blank'>3D model example</a>",    
+    "billboard": {      
+        "image": "img/ID1w-02.png",      
+        "scale": 0.5,
+        "clampToGround": true },    
+    "position": {
+      "cartographicDegrees": [138.5930217841, -34.9213855389, 96]
+    }
+  },
+    {    
+    "id": "Label-09",    
+    "name": "Wall Mounted Identification Sign",    
+    "description": "<img src='img/IDw2_09.jpg' alt='Main entry photo' width= '600' height='450'><strong>Location 5</strong><br>High level sign - Stacked format</strong> - 3,500(w) x 3,500(h)mm<br>Wall mounted<br>Illuminated<br>Single-sided<br><br><strong>LOGO</strong><br>Fabricated aluminium, returns painted white<br>Flexface sign faces with blue day/night vinyl<br>Aluminium trim angles to secure sign face<br><br><strong>LETTERS</strong><br>Fabricated aluminium, returns painted white<br>Corian sign faces with blue day/night vinyl<br>All internal sign faces painted white<br>Logo and letters fixed directly to building facade,<br>internally illuminated through faces,<br>sign to illuminate white at night.<br><br><a href='ID_02.html' target='_blank'>3D model example</a>",       
+    "billboard": {      
+        "image": "img/ID1w-01.png",      
+        "scale": 0.5,
+        "clampToGround": true },    
+    "position": {
+      "cartographicDegrees": [138.5904109087, -34.923580915, 75]
+    }
+  },
+    {    
+    "id": "Label-10",    
+    "name": "Wall Mounted Identification Sign",    
+    "description": "<img src='img/IDw2_10.jpg' alt='Main entry photo' width= '600' height='450'><strong>Location 12</strong><br>High level sign - Stacked format</strong> - 3,500(w) x 3,500(h)mm<br>Wall Mounted<br>Illuminated<br>Single-sided<br><br><strong>LOGO</strong><br>Fabricated aluminium, returns painted white<br>Flexface sign faces with blue day/night vinyl<br>Aluminium trim angles to secure sign face<br><br><strong>LETTERS</strong><br>Fabricated aluminium, returns painted white<br>Corian sign faces with blue day/night vinyl<br>All internal sign faces painted white<br>Logo and letters fixed directly to building facade,<br>internally illuminated through faces,<br>sign to illuminate white at night.<br><br><a href='ID_02.html' target='_blank'>3D model example</a>",     
+    "billboard": {      
+        "image": "img/ID1w-02.png",      
+        "scale": 0.5,
+        "clampToGround": true },    
+    "position": {
+      "cartographicDegrees": [138.5909161858, -34.9240172413, 75]
+    }
+  }
+]
+
+
